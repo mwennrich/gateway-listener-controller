@@ -34,7 +34,7 @@ kubectl apply -f https://github.com/kubernetes-sigs/gateway-api/releases/downloa
 ### Clone project and install dependencies
 
 ```bash
-cd /home/iz00848/git/mwennrich/gateway-listener-controller
+git clone github.com/mwennrich/gateway-listener-controller
 go mod tidy
 ```
 
